@@ -1,7 +1,8 @@
-Welcome to the Dumbledore-s-Army-Sistemas-Inform-ticos wiki!
+Dumbledore's Army Sistemas Informáticos es un grupo desarrollador de software con sede en La Plata, Buenos Aires, Argentina fundado en septiembre del años 2015.
 
-Aquí es donde se encontrarán las Entrevistas + Cuestionario + SRS, Planificación, Pila de Producto y Riesgos
+Su proyecto actual es sistematizar el blog CouchInn quen conectar gente que quiere ofrecer un espacio en su hogar para alojar a visitantes con viajeros que busquen convivir con nativos del lugar compartiendo sus tradiciones y costumbres.
 
-link hacia la carpeta en dropbox que guarda todos los archivos referido a lo anterior
-
-https://www.dropbox.com/home/Ingenieria%20del%20Software%202015
+Integrantes:
+Castillo Barrera, Amarís Lorena. Rol: Scrum Master
+Risso, Agustín Lautaro. Rol: Desarrollador
+Sanjuán, Diego Nicolas. Rol: Desarrolador
