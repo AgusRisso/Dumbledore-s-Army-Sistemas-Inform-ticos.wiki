@@ -1,4 +1,4 @@
-La documentación asociada al proyecto se encontrará en el siguente link:
+La documentación asociada al proyecto se encontrará en los siguentes links:
 
 Srs-830-3015:
 https://www.dropbox.com/s/3tyz4n99ajgtd96/SRS%20830%20Final.doc?dl=0
