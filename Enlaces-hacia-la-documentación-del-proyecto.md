@@ -10,4 +10,4 @@ Cuestionario:
 https://www.dropbox.com/s/abvkcczssk9lydo/Cuestionarios%20Final.doc?dl=0
 
 Plan de Gestion De Proyecto
-https://www.dropbox.com/home/Ingenieria%20del%20Software%202015/Entrega%20Dos?preview=PGP-2015-final.doc
+https://www.dropbox.com/s/8z4v8elnxovv2lm/PGP-2015-final.doc?dl=0
