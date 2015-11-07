@@ -9,5 +9,11 @@ https://www.dropbox.com/s/sra5y4shbpjvpgb/Entrevista-Final.doc?dl=0
 Cuestionario:
 https://www.dropbox.com/s/mau2w53uuqhsdt7/Cuestionario-Final.doc?dl=0
 
-Plan de Gestion De Proyecto
+Plan de Gestión De Proyecto:
 https://www.dropbox.com/s/8z4v8elnxovv2lm/PGP-2015-final.doc?dl=0
+
+Riesgos:
+https://www.dropbox.com/s/52d4uomifsyo6m8/Riesgos%202015.doc?dl=0
+
+Diseño de interfaces:
+https://www.dropbox.com/s/c6dzp7m0yq2rl8p/Dise%C3%B1o-de-Interfaces-2015-final.doc?dl=0
