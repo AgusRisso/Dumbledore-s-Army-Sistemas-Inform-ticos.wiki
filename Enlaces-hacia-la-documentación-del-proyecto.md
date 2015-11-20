@@ -17,3 +17,6 @@ https://www.dropbox.com/s/52d4uomifsyo6m8/Riesgos%202015.doc?dl=0
 
 Diseño de interfaces:
 https://www.dropbox.com/s/c6dzp7m0yq2rl8p/Dise%C3%B1o-de-Interfaces-2015-final.doc?dl=0
+
+Scrum diarios, primer sprint:
+https://www.dropbox.com/s/qe3s3jfmk1nnkp1/scrums%20diarios.txt?dl=0
