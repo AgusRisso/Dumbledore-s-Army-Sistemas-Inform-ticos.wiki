@@ -74,12 +74,11 @@ Jueves 26/11
 
 ¿Que se hizo?
 
-Finalizacion de las historias de usuario Registrarse, eliminar hospedaje, modificar mis datos, convertirse en usuario premium, reservar hospedaje y recuperar mi clave se agregaron validaciones al crear hospedaje
+Finalizacion de las historias de usuario Registrarse, eliminar hospedaje, modificar mis datos, convertirse en usuario premium, reservar hospedaje y recuperar mi clave se agregaron validaciones al crear hospedaje, y se logro el traspaso a heroku
 
 ¿Que problemas tuvimos ?
 
-No se pudo pasar la base de datos a heroku
-
+No se comenzo la historia de usuario buscar
 ¿Que se va hacer mañana?
 
 Presentacion del segundo sprint
