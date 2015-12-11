@@ -88,17 +88,78 @@ Presentacion del segundo sprint
 -Scrum master: Risso, Agustin Lautaro
 
 jueves 03/12/2015
+
 ¿Que se hizo?
 Se comenzó con el desarrollo de la búsqueda de hospedajes, la aceptación de reservas de hospedajes de parte de un usuario registrado y la validación de los espacios en blancos en los usuarios premiums.
+
 ¿Que problemas tuvimos?
 No se implementó toda la funcionalidad de las mismas de la búsqueda de hospedaje ni de la aceptación de reservas de hospedajes por falta de tiempo.
+
 ¿Que se va a hacer mañana?
 Terminar la funcionalidad de las mismas.
 
 viernes 04/12/2015
+
 ¿Que se hizo?
 Se comenzó con el desarrollo de visualizar la ganancia de entre dos fechas con respecto a los usuarios registrados que se hicieron premium, se continuo con el desarrollo de la búsqueda de hospedajes, se termino la validación de los espacios en blancos en los usuarios premiums y la aceptación de reservas de hospedajes de parte de un usuario registrados.
+
 ¿Que problemas tuvimos?
 No se implementó toda la funcionalidad de la búsqueda por falta de tiempo.
+
 ¿Que se va a hacer mañana?
 Terminar la funcionalidad de la búsqueda, desarrollar la visualización de la ganancia, continuar con el desarrollo de la eliminación de hospedajes
+
+sábado 05/12/2015
+
+¿Que se hizo?
+Se terminó la visualización de la ganancia de entre dos fechas con respecto a los usuarios registrados que se hicieron premium y con la eliminación de hospedajes, se continuo con el desarrollo de la búsqueda de hospedajes, y se comenzó con el desarrollo de poder reservar hospedajes.
+
+¿Que problemas tuvimos?
+Modificar la base de datos para que ahora se puedan reservar hospedajes.
+
+¿Que se va a hacer mañana?
+Terminar la funcionalidad de la búsquedas y continuar con la reserva de hospedajes.
+
+lunes 07/12/2015
+
+¿Que se hizo?
+Se continuo con el desarrollo de la búsqueda de hospedajes, se terminó con el desarrollo de poder reservar hospedajes, y se esta desarrollando la visualización las calificaciones dadas y recibidas, y poder valorar un usuario luego de haberse hospedado.
+
+¿Que problemas tuvimos?
+Modificar la base de datos para que ahora se puedan rechazar hospedajes, y agregar las valoraciones a la misma.
+
+¿Que se va a hacer mañana?
+Terminar la funcionalidad de la búsquedas y la reserva de hospedajes, continuar la visualización las calificaciones dadas y recibidas.
+
+martes 08/12/2015
+
+¿Que se hizo?
+Se continuo con el desarrollo de la búsqueda de hospedajes, se terminó con la visualización las calificaciones dadas y recibidas, y poder valorar un usuario luego de haberse hospedado.
+
+¿Que problemas tuvimos?
+Que la búsqueda se puede realizar por reservas hechas.
+
+¿Que se va a hacer mañana?
+Terminar la funcionalidad de la búsqueda.
+
+miércoles 09/12/2015
+
+¿Que se hizo?
+Se terminó con el desarrollo de la búsqueda de hospedajes.
+
+¿Que problemas tuvimos?
+Ninguno.
+
+¿Que se va a hacer mañana?
+Dar un retoque final a las vistas y botones.
+
+jueves 10/12/2015
+
+¿Que se hizo?
+Se retocaron y modificaron algunas vistas.
+
+¿Que problemas tuvimos?
+Ninguno.
+
+¿Que se va a hacer mañana?
+Entregar lo desarrollado al cliente.
