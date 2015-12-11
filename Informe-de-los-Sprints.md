@@ -151,12 +151,12 @@ Se terminó con el desarrollo de la búsqueda de hospedajes.
 Ninguno.
 
 ¿Que se va a hacer mañana?
-Dar un retoque final a las vistas y botones.
+Dar un retoque final a las vistas y botones, y subir el proyecto a Heroku.
 
 jueves 10/12/2015
 
 ¿Que se hizo?
-Se retocaron y modificaron algunas vistas.
+Se retocaron y modificaron algunas vistas y se subió el proyecto a Heroku.
 
 ¿Que problemas tuvimos?
 Ninguno.
